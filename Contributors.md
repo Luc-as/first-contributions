@@ -9,7 +9,6 @@
 - [marmiju](https://github.com/marmiju)
 sardor Uchqunov
 - [Ernesto Donado](https://github.com/edonado2)
-- [lucas].(https://github.com/Luc-as)
 - [Xephyronix](https://github.com/Xephyronix)
 - [Anurag]<--
 - [Chris Emmah](https://github.com/christhestormborn/first-contributions.git)
